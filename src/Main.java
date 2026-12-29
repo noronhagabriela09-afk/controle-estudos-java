@@ -23,6 +23,7 @@ void main() {
     for (SessaoEstudo sessao : sessoes) {
         if (sessao.getTema().equals("SQL")) {
             IO.println(sessao);
+
         }
     }
     IO.println("Removendo sessão faculdade...");
